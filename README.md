@@ -115,7 +115,7 @@ FROM customer_data;
 |------|-------------|
 | `FunnelProject.xlsx` | Raw dataset with 200 customer records |
 | `customer_data.csv` | CSV version of the dataset |
-| `User_Journey_Funnel_Project.pbix` | Power BI dashboard file |
+| `User_Journey_Funnel_Project1.pbix` | Power BI dashboard file |
 | `README.md` | Project documentation |
 
 ---
